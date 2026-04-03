@@ -1,0 +1,42 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #fff0f3; /* Light romantic pink */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    touch-action: none; /* Prevents screen scrolling */
+}
+
+#gameCanvas {
+    display: block;
+}
+
+#rotate-overlay, #start-screen {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    text-align: center;
+}
+
+/* Hide rotate message in landscape */
+@media (orientation: landscape) {
+    #rotate-overlay { display: none; }
+}
+
+#start-btn {
+    padding: 20px 50px;
+    font-size: 22px;
+    font-weight: bold;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(255, 77, 77, 0.3);
+    cursor: pointer;
+}
